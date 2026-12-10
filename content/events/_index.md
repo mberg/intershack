@@ -10,10 +10,12 @@ description: "Year-round events and activities for Intershack members"
 **Location:** Tower Bar
 **Time:** 4:00 - 6:00 PM
 
-### Skating and Pizza Party
-**Monday, December 28, 2026**
-**Location:** Indoor Hockey Arena
+### Holiday Skating and Pizza Party
+**Sunday, December 27, 2026**
+**Location:** Jay Peak Resort Skating Arena
 **Time:** 4:00 - 6:00 PM
+
+You can bring your own skates or rent them there. Please RSVP by December 16, 2026 to [intershackgroup@gmail.com](mailto:intershackgroup@gmail.com?subject=RSVP%3A%20Holiday%20Skating%20and%20Pizza%20Party).
 
 ---
 

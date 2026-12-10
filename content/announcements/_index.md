@@ -3,21 +3,19 @@ title: "Announcements"
 description: "Latest announcements and important information for Intershack members"
 ---
 
+<div class="not-prose mb-10 rounded-lg border-l-8 border-intershack-terracotta bg-intershack-cream p-6 shadow-md">
+  <h2 class="text-3xl font-bold text-intershack-green mb-4">Intershack Holiday Skating and Pizza Party</h2>
+  <p class="mb-1"><strong>Date:</strong> Sunday, December 27, 2026</p>
+  <p class="mb-1"><strong>Time:</strong> 4:00 - 6:00 PM</p>
+  <p class="mb-4"><strong>Location:</strong> Jay Peak Resort Skating Arena</p>
+  <p class="mb-4">You can bring your own skates or rent them there!</p>
+  <p class="mb-4 font-bold">Please RSVP by December 16, 2026 to <a href="mailto:intershackgroup@gmail.com?subject=RSVP%3A%20Holiday%20Skating%20and%20Pizza%20Party" class="text-intershack-green underline">intershackgroup@gmail.com</a></p>
+  <p>We hope to see many of you there!</p>
+</div>
+
 ## Renew Your Membership for 2026-2027
 
 It's time to renew your Intershack membership for 2026-2027! Please visit the [Membership](/membership/) page and follow the instructions to renew.
-
----
-
-## Upcoming Events
-
-**Welcome Party**  
-Saturday, November 28, 4:00 - 6:00 PM  
-Tower Bar
-
-**Skating and Pizza Party**  
-Monday, December 28, 4:00 - 6:00 PM  
-Indoor Hockey Arena
 
 ---
 
